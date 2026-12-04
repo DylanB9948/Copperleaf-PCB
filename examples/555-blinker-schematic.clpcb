@@ -1,0 +1,1744 @@
+{
+ "format": "copperleaf-pcb",
+ "version": 1,
+ "board": {
+  "name": "555-blinker-schematic",
+  "outline": [
+   {
+    "x": 0,
+    "y": 2
+   },
+   {
+    "x": 0.038429,
+    "y": 1.609819
+   },
+   {
+    "x": 0.152241,
+    "y": 1.234633
+   },
+   {
+    "x": 0.337061,
+    "y": 0.88886
+   },
+   {
+    "x": 0.585786,
+    "y": 0.585786
+   },
+   {
+    "x": 0.88886,
+    "y": 0.337061
+   },
+   {
+    "x": 1.234633,
+    "y": 0.152241
+   },
+   {
+    "x": 1.609819,
+    "y": 0.038429
+   },
+   {
+    "x": 2,
+    "y": 0
+   },
+   {
+    "x": 48.8,
+    "y": 0
+   },
+   {
+    "x": 49.147296,
+    "y": 0.030384
+   },
+   {
+    "x": 49.48404,
+    "y": 0.120615
+   },
+   {
+    "x": 49.8,
+    "y": 0.267949
+   },
+   {
+    "x": 50.085575,
+    "y": 0.467911
+   },
+   {
+    "x": 50.332089,
+    "y": 0.714425
+   },
+   {
+    "x": 50.532051,
+    "y": 1
+   },
+   {
+    "x": 50.679385,
+    "y": 1.31596
+   },
+   {
+    "x": 50.769616,
+    "y": 1.652704
+   },
+   {
+    "x": 50.8,
+    "y": 2
+   },
+   {
+    "x": 50.8,
+    "y": 36.1
+   },
+   {
+    "x": 50.761571,
+    "y": 36.490181
+   },
+   {
+    "x": 50.647759,
+    "y": 36.865367
+   },
+   {
+    "x": 50.462939,
+    "y": 37.21114
+   },
+   {
+    "x": 50.214214,
+    "y": 37.514214
+   },
+   {
+    "x": 49.91114,
+    "y": 37.762939
+   },
+   {
+    "x": 49.565367,
+    "y": 37.947759
+   },
+   {
+    "x": 49.190181,
+    "y": 38.061571
+   },
+   {
+    "x": 48.8,
+    "y": 38.1
+   },
+   {
+    "x": 2,
+    "y": 38.1
+   },
+   {
+    "x": 1.652704,
+    "y": 38.069616
+   },
+   {
+    "x": 1.31596,
+    "y": 37.979385
+   },
+   {
+    "x": 1,
+    "y": 37.832051
+   },
+   {
+    "x": 0.714425,
+    "y": 37.632089
+   },
+   {
+    "x": 0.467911,
+    "y": 37.385575
+   },
+   {
+    "x": 0.267949,
+    "y": 37.1
+   },
+   {
+    "x": 0.120615,
+    "y": 36.78404
+   },
+   {
+    "x": 0.030384,
+    "y": 36.447296
+   },
+   {
+    "x": 0,
+    "y": 36.1
+   }
+  ],
+  "layers": 2,
+  "thickness": 1.6
+ },
+ "settings": {
+  "units": "mm",
+  "grid": 1.27,
+  "traceWidth": 0.4,
+  "viaDiameter": 1,
+  "viaDrill": 0.5,
+  "padShape": "round",
+  "padSize": 1.8,
+  "padDrill": 1,
+  "textSize": 1.5,
+  "rules": {
+   "clearance": 0.2,
+   "minTrace": 0.2,
+   "minDrill": 0.3,
+   "minAnnular": 0.15,
+   "maskExpansion": 0.05,
+   "tentVias": false,
+   "edgeClearance": 0.3
+  }
+ },
+ "items": [],
+ "nextId": 1,
+ "schematic": {
+  "items": [
+   {
+    "type": "symbol",
+    "id": "s1000",
+    "def": {
+     "name": "NE555 timer",
+     "category": "ICs",
+     "prefix": "U",
+     "value": "NE555",
+     "footprint": "DIP-8",
+     "description": "555 timer (DIP-8)",
+     "graphics": [
+      {
+       "t": "rect",
+       "x0": -5.08,
+       "y0": 5.08,
+       "x1": 5.08,
+       "y1": -5.08,
+       "fill": false
+      }
+     ],
+     "pins": [
+      {
+       "num": "4",
+       "name": "RST",
+       "x": -7.62,
+       "y": 2.54,
+       "dir": 0,
+       "len": 2.54
+      },
+      {
+       "num": "2",
+       "name": "TRIG",
+       "x": -7.62,
+       "y": 0,
+       "dir": 0,
+       "len": 2.54
+      },
+      {
+       "num": "6",
+       "name": "THR",
+       "x": -7.62,
+       "y": -2.54,
+       "dir": 0,
+       "len": 2.54
+      },
+      {
+       "num": "3",
+       "name": "OUT",
+       "x": 7.62,
+       "y": 2.54,
+       "dir": 180,
+       "len": 2.54
+      },
+      {
+       "num": "7",
+       "name": "DIS",
+       "x": 7.62,
+       "y": 0,
+       "dir": 180,
+       "len": 2.54
+      },
+      {
+       "num": "5",
+       "name": "CV",
+       "x": 7.62,
+       "y": -2.54,
+       "dir": 180,
+       "len": 2.54
+      },
+      {
+       "num": "8",
+       "name": "VCC",
+       "x": 0,
+       "y": 7.62,
+       "dir": 270,
+       "len": 2.54
+      },
+      {
+       "num": "1",
+       "name": "GND",
+       "x": 0,
+       "y": -7.62,
+       "dir": 90,
+       "len": 2.54
+      }
+     ],
+     "refPos": {
+      "x": 3.2,
+      "y": 6.2
+     },
+     "valuePos": {
+      "x": 3.4,
+      "y": -6.2
+     },
+     "showPinNames": true,
+     "showPinNumbers": true
+    },
+    "ref": "U1",
+    "value": "NE555",
+    "footprint": "DIP-8",
+    "x": 50.8,
+    "y": 50.8,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1001",
+    "def": {
+     "name": "Resistor",
+     "category": "Passives",
+     "prefix": "R",
+     "value": "10k",
+     "footprint": "Resistor 400 mil",
+     "description": "Resistor",
+     "graphics": [
+      {
+       "t": "rect",
+       "x0": -2.54,
+       "y0": 1.016,
+       "x1": 2.54,
+       "y1": -1.016,
+       "fill": false
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "",
+       "x": -5.08,
+       "y": 0,
+       "dir": 0,
+       "len": 2.54
+      },
+      {
+       "num": "2",
+       "name": "",
+       "x": 5.08,
+       "y": 0,
+       "dir": 180,
+       "len": 2.54
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 2.8
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -2.8
+     }
+    },
+    "ref": "R1",
+    "value": "1k",
+    "footprint": "Resistor 400 mil",
+    "x": 66.04,
+    "y": 60.96,
+    "rot": 90,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1002",
+    "def": {
+     "name": "Resistor",
+     "category": "Passives",
+     "prefix": "R",
+     "value": "10k",
+     "footprint": "Resistor 400 mil",
+     "description": "Resistor",
+     "graphics": [
+      {
+       "t": "rect",
+       "x0": -2.54,
+       "y0": 1.016,
+       "x1": 2.54,
+       "y1": -1.016,
+       "fill": false
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "",
+       "x": -5.08,
+       "y": 0,
+       "dir": 0,
+       "len": 2.54
+      },
+      {
+       "num": "2",
+       "name": "",
+       "x": 5.08,
+       "y": 0,
+       "dir": 180,
+       "len": 2.54
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 2.8
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -2.8
+     }
+    },
+    "ref": "R3",
+    "value": "47k",
+    "footprint": "Resistor 400 mil",
+    "x": 66.04,
+    "y": 45.72,
+    "rot": 90,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1003",
+    "def": {
+     "name": "Capacitor",
+     "category": "Passives",
+     "prefix": "C",
+     "value": "100nF",
+     "footprint": "Ceramic cap 2.54mm",
+     "description": "Non-polarised capacitor",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.635,
+         "y": 2.032
+        },
+        {
+         "x": -0.635,
+         "y": -2.032
+        }
+       ],
+       "w": 0.35
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0.635,
+         "y": 2.032
+        },
+        {
+         "x": 0.635,
+         "y": -2.032
+        }
+       ],
+       "w": 0.35
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "",
+       "x": -5.08,
+       "y": 0,
+       "dir": 0,
+       "len": 4.445
+      },
+      {
+       "num": "2",
+       "name": "",
+       "x": 5.08,
+       "y": 0,
+       "dir": 180,
+       "len": 4.445
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 3.4
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -3.4
+     }
+    },
+    "ref": "C1",
+    "value": "10uF",
+    "footprint": "Ceramic cap 2.54mm",
+    "x": 35.56,
+    "y": 40.64,
+    "rot": 90,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1004",
+    "def": {
+     "name": "Capacitor",
+     "category": "Passives",
+     "prefix": "C",
+     "value": "100nF",
+     "footprint": "Ceramic cap 2.54mm",
+     "description": "Non-polarised capacitor",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.635,
+         "y": 2.032
+        },
+        {
+         "x": -0.635,
+         "y": -2.032
+        }
+       ],
+       "w": 0.35
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0.635,
+         "y": 2.032
+        },
+        {
+         "x": 0.635,
+         "y": -2.032
+        }
+       ],
+       "w": 0.35
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "",
+       "x": -5.08,
+       "y": 0,
+       "dir": 0,
+       "len": 4.445
+      },
+      {
+       "num": "2",
+       "name": "",
+       "x": 5.08,
+       "y": 0,
+       "dir": 180,
+       "len": 4.445
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 3.4
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -3.4
+     }
+    },
+    "ref": "C2",
+    "value": "10nF",
+    "footprint": "Ceramic cap 2.54mm",
+    "x": 60.96,
+    "y": 40.64,
+    "rot": 90,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1005",
+    "def": {
+     "name": "Resistor",
+     "category": "Passives",
+     "prefix": "R",
+     "value": "10k",
+     "footprint": "Resistor 400 mil",
+     "description": "Resistor",
+     "graphics": [
+      {
+       "t": "rect",
+       "x0": -2.54,
+       "y0": 1.016,
+       "x1": 2.54,
+       "y1": -1.016,
+       "fill": false
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "",
+       "x": -5.08,
+       "y": 0,
+       "dir": 0,
+       "len": 2.54
+      },
+      {
+       "num": "2",
+       "name": "",
+       "x": 5.08,
+       "y": 0,
+       "dir": 180,
+       "len": 2.54
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 2.8
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -2.8
+     }
+    },
+    "ref": "R2",
+    "value": "330",
+    "footprint": "Resistor 400 mil",
+    "x": 81.28,
+    "y": 53.34,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1006",
+    "def": {
+     "name": "LED",
+     "category": "Diodes",
+     "prefix": "D",
+     "value": "RED",
+     "footprint": "LED 5mm",
+     "description": "Light-emitting diode (pin 1 = cathode, right)",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": 1.27
+        },
+        {
+         "x": -1.27,
+         "y": -1.27
+        },
+        {
+         "x": 1.27,
+         "y": 0
+        }
+       ],
+       "fill": true
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 1.27,
+         "y": 1.27
+        },
+        {
+         "x": 1.27,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.3,
+         "y": 1.6
+        },
+        {
+         "x": 0.4757359312880715,
+         "y": 2.3757359312880713
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0.9,
+         "y": 2.8
+        },
+        {
+         "x": 0.2636038969321073,
+         "y": 2.5878679656440355
+        },
+        {
+         "x": 0.6878679656440357,
+         "y": 2.163603896932107
+        }
+       ],
+       "fill": true
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0.7,
+         "y": 1.6
+        },
+        {
+         "x": 1.4757359312880713,
+         "y": 2.3757359312880713
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 1.9,
+         "y": 2.8
+        },
+        {
+         "x": 1.263603896932107,
+         "y": 2.5878679656440355
+        },
+        {
+         "x": 1.6878679656440356,
+         "y": 2.163603896932107
+        }
+       ],
+       "fill": true
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "",
+       "x": 5.08,
+       "y": 0,
+       "dir": 180,
+       "len": 3.81
+      },
+      {
+       "num": "2",
+       "name": "",
+       "x": -5.08,
+       "y": 0,
+       "dir": 0,
+       "len": 3.81
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 3.8
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -2.8
+     }
+    },
+    "ref": "D1",
+    "value": "RED",
+    "footprint": "LED 5mm",
+    "x": 91.44,
+    "y": 45.72,
+    "rot": 270,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1007",
+    "def": {
+     "name": "Connector 1x2",
+     "category": "Connectors",
+     "prefix": "J",
+     "value": "Conn_1x2",
+     "footprint": "Header 1x2",
+     "description": "2-pin connector / header",
+     "graphics": [
+      {
+       "t": "rect",
+       "x0": -2.54,
+       "y0": 2.54,
+       "x1": 1.27,
+       "y1": -2.54,
+       "fill": false
+      },
+      {
+       "t": "rect",
+       "x0": -2.54,
+       "y0": 1.52,
+       "x1": -1.27,
+       "y1": 1.02,
+       "fill": true
+      },
+      {
+       "t": "rect",
+       "x0": -2.54,
+       "y0": -1.02,
+       "x1": -1.27,
+       "y1": -1.52,
+       "fill": true
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "1",
+       "x": -5.08,
+       "y": 1.27,
+       "dir": 0,
+       "len": 2.54
+      },
+      {
+       "num": "2",
+       "name": "2",
+       "x": -5.08,
+       "y": -1.27,
+       "dir": 0,
+       "len": 2.54
+      }
+     ],
+     "refPos": {
+      "x": -0.6,
+      "y": 3.87
+     },
+     "valuePos": {
+      "x": -0.6,
+      "y": -3.87
+     },
+     "showPinNumbers": true
+    },
+    "ref": "J1",
+    "value": "PWR",
+    "footprint": "Header 1x2",
+    "x": 17.78,
+    "y": 50.8,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1008",
+    "def": {
+     "name": "GND",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "GND",
+     "footprint": "",
+     "description": "Ground connection",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": -1.27
+        },
+        {
+         "x": 1.27,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.76,
+         "y": -1.78
+        },
+        {
+         "x": 0.76,
+         "y": -1.78
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.25,
+         "y": -2.29
+        },
+        {
+         "x": 0.25,
+         "y": -2.29
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "GND",
+       "x": 0,
+       "y": 0,
+       "dir": 270,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -3.4
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "GND",
+    "footprint": "",
+    "x": 50.8,
+    "y": 43.18,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1009",
+    "def": {
+     "name": "GND",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "GND",
+     "footprint": "",
+     "description": "Ground connection",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": -1.27
+        },
+        {
+         "x": 1.27,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.76,
+         "y": -1.78
+        },
+        {
+         "x": 0.76,
+         "y": -1.78
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.25,
+         "y": -2.29
+        },
+        {
+         "x": 0.25,
+         "y": -2.29
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "GND",
+       "x": 0,
+       "y": 0,
+       "dir": 270,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -3.4
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "GND",
+    "footprint": "",
+    "x": 91.44,
+    "y": 40.64,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1010",
+    "def": {
+     "name": "GND",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "GND",
+     "footprint": "",
+     "description": "Ground connection",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": -1.27
+        },
+        {
+         "x": 1.27,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.76,
+         "y": -1.78
+        },
+        {
+         "x": 0.76,
+         "y": -1.78
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.25,
+         "y": -2.29
+        },
+        {
+         "x": 0.25,
+         "y": -2.29
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "GND",
+       "x": 0,
+       "y": 0,
+       "dir": 270,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -3.4
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "GND",
+    "footprint": "",
+    "x": 35.56,
+    "y": 35.56,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1011",
+    "def": {
+     "name": "GND",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "GND",
+     "footprint": "",
+     "description": "Ground connection",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": -1.27
+        },
+        {
+         "x": 1.27,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.76,
+         "y": -1.78
+        },
+        {
+         "x": 0.76,
+         "y": -1.78
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.25,
+         "y": -2.29
+        },
+        {
+         "x": 0.25,
+         "y": -2.29
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "GND",
+       "x": 0,
+       "y": 0,
+       "dir": 270,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -3.4
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "GND",
+    "footprint": "",
+    "x": 60.96,
+    "y": 35.56,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1012",
+    "def": {
+     "name": "GND",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "GND",
+     "footprint": "",
+     "description": "Ground connection",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": -1.27
+        },
+        {
+         "x": 1.27,
+         "y": -1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.76,
+         "y": -1.78
+        },
+        {
+         "x": 0.76,
+         "y": -1.78
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -0.25,
+         "y": -2.29
+        },
+        {
+         "x": 0.25,
+         "y": -2.29
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "GND",
+       "x": 0,
+       "y": 0,
+       "dir": 270,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": 2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": -3.4
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "GND",
+    "footprint": "",
+    "x": 10.16,
+    "y": 45.72,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1013",
+    "def": {
+     "name": "VCC",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "VCC",
+     "footprint": "",
+     "description": "Power supply net VCC",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": 1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": 1.27
+        },
+        {
+         "x": 1.27,
+         "y": 1.27
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "VCC",
+       "x": 0,
+       "y": 0,
+       "dir": 90,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": -2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": 2.6
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "VCC",
+    "footprint": "",
+    "x": 50.8,
+    "y": 58.42,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1014",
+    "def": {
+     "name": "VCC",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "VCC",
+     "footprint": "",
+     "description": "Power supply net VCC",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": 1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": 1.27
+        },
+        {
+         "x": 1.27,
+         "y": 1.27
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "VCC",
+       "x": 0,
+       "y": 0,
+       "dir": 90,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": -2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": 2.6
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "VCC",
+    "footprint": "",
+    "x": 66.04,
+    "y": 66.04,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1015",
+    "def": {
+     "name": "VCC",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "VCC",
+     "footprint": "",
+     "description": "Power supply net VCC",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": 1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": 1.27
+        },
+        {
+         "x": 1.27,
+         "y": 1.27
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "VCC",
+       "x": 0,
+       "y": 0,
+       "dir": 90,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": -2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": 2.6
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "VCC",
+    "footprint": "",
+    "x": 40.64,
+    "y": 60.96,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "symbol",
+    "id": "s1016",
+    "def": {
+     "name": "VCC",
+     "category": "Power",
+     "prefix": "#PWR",
+     "value": "VCC",
+     "footprint": "",
+     "description": "Power supply net VCC",
+     "graphics": [
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": 0,
+         "y": 0
+        },
+        {
+         "x": 0,
+         "y": 1.27
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "pts": [
+        {
+         "x": -1.27,
+         "y": 1.27
+        },
+        {
+         "x": 1.27,
+         "y": 1.27
+        }
+       ]
+      }
+     ],
+     "pins": [
+      {
+       "num": "1",
+       "name": "VCC",
+       "x": 0,
+       "y": 0,
+       "dir": 90,
+       "len": 0
+      }
+     ],
+     "refPos": {
+      "x": 0,
+      "y": -2
+     },
+     "valuePos": {
+      "x": 0,
+      "y": 2.6
+     },
+     "power": true
+    },
+    "ref": "#PWR?",
+    "value": "VCC",
+    "footprint": "",
+    "x": 10.16,
+    "y": 55.88,
+    "rot": 0,
+    "mirror": false
+   },
+   {
+    "type": "wire",
+    "id": "w1017",
+    "pts": [
+     {
+      "x": 43.18,
+      "y": 50.8
+     },
+     {
+      "x": 38.1,
+      "y": 50.8
+     },
+     {
+      "x": 38.1,
+      "y": 45.72
+     },
+     {
+      "x": 35.56,
+      "y": 45.72
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1018",
+    "pts": [
+     {
+      "x": 43.18,
+      "y": 48.26
+     },
+     {
+      "x": 38.1,
+      "y": 48.26
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1019",
+    "pts": [
+     {
+      "x": 66.04,
+      "y": 40.64
+     },
+     {
+      "x": 66.04,
+      "y": 30.48
+     },
+     {
+      "x": 38.1,
+      "y": 30.48
+     },
+     {
+      "x": 38.1,
+      "y": 45.72
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1020",
+    "pts": [
+     {
+      "x": 58.42,
+      "y": 50.8
+     },
+     {
+      "x": 66.04,
+      "y": 50.8
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1021",
+    "pts": [
+     {
+      "x": 66.04,
+      "y": 50.8
+     },
+     {
+      "x": 66.04,
+      "y": 55.88
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1022",
+    "pts": [
+     {
+      "x": 58.42,
+      "y": 53.34
+     },
+     {
+      "x": 76.2,
+      "y": 53.34
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1023",
+    "pts": [
+     {
+      "x": 86.36,
+      "y": 53.34
+     },
+     {
+      "x": 91.44,
+      "y": 53.34
+     },
+     {
+      "x": 91.44,
+      "y": 50.8
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1024",
+    "pts": [
+     {
+      "x": 58.42,
+      "y": 48.26
+     },
+     {
+      "x": 60.96,
+      "y": 48.26
+     },
+     {
+      "x": 60.96,
+      "y": 45.72
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1025",
+    "pts": [
+     {
+      "x": 43.18,
+      "y": 53.34
+     },
+     {
+      "x": 40.64,
+      "y": 53.34
+     },
+     {
+      "x": 40.64,
+      "y": 60.96
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1026",
+    "pts": [
+     {
+      "x": 12.7,
+      "y": 52.07
+     },
+     {
+      "x": 10.16,
+      "y": 52.07
+     },
+     {
+      "x": 10.16,
+      "y": 55.88
+     }
+    ]
+   },
+   {
+    "type": "wire",
+    "id": "w1027",
+    "pts": [
+     {
+      "x": 12.7,
+      "y": 49.53
+     },
+     {
+      "x": 10.16,
+      "y": 49.53
+     },
+     {
+      "x": 10.16,
+      "y": 45.72
+     }
+    ]
+   },
+   {
+    "type": "label",
+    "id": "l1",
+    "x": 70,
+    "y": 53.34,
+    "text": "OUT",
+    "rot": 0
+   }
+  ],
+  "title": "555 LED blinker"
+ }
+}

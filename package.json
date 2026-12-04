@@ -1,0 +1,138 @@
+{
+  "name": "copperleaf-pcb",
+  "productName": "Copperleaf PCB",
+  "version": "0.2.0",
+  "description": "A free, simple, open-source PCB editor for Windows, macOS and Linux with Gerber export.",
+  "license": "MIT",
+  "author": "Copperleaf PCB contributors",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "start": "npm run build && electron .",
+    "dist": "npm run build && node scripts/dist.mjs --mac --win --linux",
+    "dist:mac": "npm run build && node scripts/dist.mjs --mac",
+    "dist:win": "npm run build && node scripts/dist.mjs --win",
+    "dist:linux": "npm run build && node scripts/dist.mjs --linux",
+    "licenses": "node scripts/check-licenses.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/copperleaf-pcb.git"
+  },
+  "homepage": "https://github.com/your-username/copperleaf-pcb",
+  "keywords": [
+    "pcb",
+    "eda",
+    "gerber",
+    "electronics",
+    "circuit-board",
+    "electron"
+  ],
+  "build": {
+    "appId": "org.copperleaf.pcb",
+    "productName": "Copperleaf PCB",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "fileAssociations": [
+      {
+        "ext": "clpcb",
+        "name": "Copperleaf PCB board",
+        "role": "Editor"
+      }
+    ],
+    "mac": {
+      "category": "public.app-category.developer-tools",
+      "identity": null,
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ]
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Copperleaf PCB",
+      "artifactName": "Copperleaf-PCB-Setup-${version}.${ext}"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "Electronics",
+      "maintainer": "Copperleaf PCB contributors"
+    },
+    "publish": {
+      "provider": "github"
+    },
+    "portable": {
+      "artifactName": "Copperleaf-PCB-${version}-portable.${ext}"
+    },
+    "dmg": {
+      "artifactName": "Copperleaf-PCB-${version}-mac-${arch}.${ext}",
+      "title": "Copperleaf PCB ${version}"
+    },
+    "appImage": {
+      "artifactName": "Copperleaf-PCB-${version}.${ext}"
+    },
+    "deb": {
+      "artifactName": "copperleaf-pcb_${version}_${arch}.${ext}"
+    },
+    "afterPack": "build/adhoc-sign.cjs"
+  }
+}
