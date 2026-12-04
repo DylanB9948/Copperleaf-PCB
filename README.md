@@ -59,7 +59,7 @@ The free builds are **not code-signed**, so the first launch shows a warning:
 
 ## Building from source
 
-If you'd rather not use the prebuilt installers, you can build Copperleaf yourself. It takes about five minutes.
+If you'd rather not use the prebuilt installers, you can build Copperleaf yourself. It takes  five minutes.
 
 ### 1. Install the tools
 
@@ -161,7 +161,7 @@ The **Web version** workflow publishes the browser version to GitHub Pages on ev
 | Copperleaf parts library `.clparts` | ✅ | ✅ |
 | BOM / pick-and-place CSV, PCB SVG, schematic SVG | | ✅ |
 
-**About ExpressPCB files:** ExpressPCB's `.pcb`/`.sch` formats are proprietary and undocumented, so Copperleaf can't open them. To bring a design across, redraw it (usually quick for the small boards these tools are made for), or open its exported Gerbers in Copperleaf's preview. Copperleaf's own format is open and readable, so your designs are never locked in.
+
 
 ## Project layout
 
